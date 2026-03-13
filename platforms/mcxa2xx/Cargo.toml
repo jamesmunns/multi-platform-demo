@@ -20,11 +20,14 @@ rand_core = "0.9"
 static_cell = "2.1.1"
 tmp108 = "0.4.0"
 
+[dependencies.services]
+path = "../../services"
+
 [dependencies.embassy-mcxa]
 version = "0.1.0"
 # note: no crates-io release, just a git dep
-git = "https://github.com/embassy-rs/embassy"
-rev = "17f06cadc8af977bcaf01c2f52c3e3ed70443112"
+git = "https://github.com/jamesmunns/embassy"
+rev = "fb188a7bb55767fb283ddcb6cbe7558c5577e971"
 features = [
   "defmt",
   "unstable-pac",
@@ -73,8 +76,8 @@ build = [
 ]
 
 [patch.crates-io]
-embassy-embedded-hal = { git = "https://github.com/embassy-rs/embassy", rev = "17f06cadc8af977bcaf01c2f52c3e3ed70443112" }
-embassy-executor = { git = "https://github.com/embassy-rs/embassy", rev = "17f06cadc8af977bcaf01c2f52c3e3ed70443112" }
-embassy-sync = { git = "https://github.com/embassy-rs/embassy", rev = "17f06cadc8af977bcaf01c2f52c3e3ed70443112" }
-embassy-time = { git = "https://github.com/embassy-rs/embassy", rev = "17f06cadc8af977bcaf01c2f52c3e3ed70443112" }
-embassy-time-driver = { git = "https://github.com/embassy-rs/embassy", rev = "17f06cadc8af977bcaf01c2f52c3e3ed70443112" }
+embassy-embedded-hal = { git = "https://github.com/jamesmunns/embassy", rev = "fb188a7bb55767fb283ddcb6cbe7558c5577e971" }
+embassy-executor = { git = "https://github.com/jamesmunns/embassy", rev = "fb188a7bb55767fb283ddcb6cbe7558c5577e971" }
+embassy-sync = { git = "https://github.com/jamesmunns/embassy", rev = "fb188a7bb55767fb283ddcb6cbe7558c5577e971" }
+embassy-time = { git = "https://github.com/jamesmunns/embassy", rev = "fb188a7bb55767fb283ddcb6cbe7558c5577e971" }
+embassy-time-driver = { git = "https://github.com/jamesmunns/embassy", rev = "fb188a7bb55767fb283ddcb6cbe7558c5577e971" }
